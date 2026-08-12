@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-08-12T08:22:49 PDT" name="Suite" finished-at="2026-08-12T08:22:58 PDT" duration-ms="8554">
+    <groups>
+      <group name="Master">
+        <method signature="TC_AccountRegistration.verifyAccountRegister()[pri:0, instance:testCases.TC_AccountRegistration@30af5b6b]" name="verifyAccountRegister" class="testCases.TC_AccountRegistration"/>
+        <method signature="TC_AccountRegistration.verifyAccountRegister()[pri:0, instance:testCases.TC_AccountRegistration@289710d9]" name="verifyAccountRegister" class="testCases.TC_AccountRegistration"/>
+      </group> <!-- Master -->
+      <group name="Regression">
+        <method signature="TC_AccountRegistration.verifyAccountRegister()[pri:0, instance:testCases.TC_AccountRegistration@30af5b6b]" name="verifyAccountRegister" class="testCases.TC_AccountRegistration"/>
+        <method signature="TC_AccountRegistration.verifyAccountRegister()[pri:0, instance:testCases.TC_AccountRegistration@289710d9]" name="verifyAccountRegister" class="testCases.TC_AccountRegistration"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-08-12T08:22:49 PDT" name="TestChrome" finished-at="2026-08-12T08:22:54 PDT" duration-ms="4604">
+      <class name="testCases.TC_AccountRegistration">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_AccountRegistration@30af5b6b]" started-at="2026-08-12T08:22:49 PDT" name="setUp" finished-at="2026-08-12T08:22:51 PDT" duration-ms="2116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAccountRegister()[pri:0, instance:testCases.TC_AccountRegistration@30af5b6b]" started-at="2026-08-12T08:22:51 PDT" name="verifyAccountRegister" finished-at="2026-08-12T08:22:53 PDT" duration-ms="2042" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAccountRegister -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_AccountRegistration@30af5b6b]" started-at="2026-08-12T08:22:53 PDT" name="tearDown" finished-at="2026-08-12T08:22:54 PDT" duration-ms="235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_AccountRegistration -->
+    </test> <!-- TestChrome -->
+    <test started-at="2026-08-12T08:22:54 PDT" name="TestEdge" finished-at="2026-08-12T08:22:58 PDT" duration-ms="3667">
+      <class name="testCases.TC_AccountRegistration">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC_AccountRegistration@289710d9]" started-at="2026-08-12T08:22:54 PDT" name="setUp" finished-at="2026-08-12T08:22:56 PDT" duration-ms="1702" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAccountRegister()[pri:0, instance:testCases.TC_AccountRegistration@289710d9]" started-at="2026-08-12T08:22:56 PDT" name="verifyAccountRegister" finished-at="2026-08-12T08:22:57 PDT" duration-ms="1769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAccountRegister -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC_AccountRegistration@289710d9]" started-at="2026-08-12T08:22:57 PDT" name="tearDown" finished-at="2026-08-12T08:22:58 PDT" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC_AccountRegistration -->
+    </test> <!-- TestEdge -->
+  </suite> <!-- Suite -->
+</testng-results>
