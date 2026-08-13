@@ -262,3 +262,29 @@
 11:59:49.643 [main] INFO   testCases.TC_AccountRegistration - clicking on my account
 11:59:50.030 [main] INFO   testCases.TC_AccountRegistration - On register page
 11:59:51.536 [main] INFO   testCases.TC_AccountRegistration - Registration successful
+08:53:33.495 [main] INFO   testCases.TC_AccountRegistration - landed to homepage
+08:53:33.566 [main] INFO   testCases.TC_AccountRegistration - clicking on my account
+08:53:34.093 [main] INFO   testCases.TC_AccountRegistration - On register page
+08:53:35.558 [main] INFO   testCases.TC_AccountRegistration - Registration successful
+08:53:37.362 [main] INFO   testCases.TC_Login - on the homepage
+08:53:37.450 [main] INFO   testCases.TC_Login - clicked on myaccount
+08:53:37.697 [main] INFO   testCases.TC_Login - clicked on Login
+08:53:37.794 [main] INFO   testCases.TC_Login - filled email
+08:53:37.853 [main] INFO   testCases.TC_Login - filled password
+08:53:40.933 [main] INFO   testCases.TC_Login - clicked on login
+09:54:18.142 [main] INFO   testCases.TC_AccountRegistration - landed to homepage
+09:54:18.172 [main] INFO   testCases.TC_AccountRegistration - clicking on my account
+09:54:18.578 [main] INFO   testCases.TC_AccountRegistration - On register page
+09:54:20.655 [main] INFO   testCases.TC_AccountRegistration - Registration successful
+09:54:22.708 [main] INFO   testCases.TC_AccountRegistration - landed to homepage
+09:54:22.708 [main] INFO   testCases.TC_AccountRegistration - clicking on my account
+09:54:24.026 [main] INFO   testCases.TC_AccountRegistration - On register page
+09:54:25.323 [main] INFO   testCases.TC_AccountRegistration - Registration successful
+10:13:20.496 [main] INFO   testCases.TC_AccountRegistration - landed to homepage
+10:13:20.531 [main] INFO   testCases.TC_AccountRegistration - clicking on my account
+10:13:20.884 [main] INFO   testCases.TC_AccountRegistration - On register page
+10:13:22.380 [main] INFO   testCases.TC_AccountRegistration - Registration successful
+10:13:24.814 [main] INFO   testCases.TC_AccountRegistration - landed to homepage
+10:13:24.814 [main] INFO   testCases.TC_AccountRegistration - clicking on my account
+10:13:25.193 [main] INFO   testCases.TC_AccountRegistration - On register page
+10:13:26.706 [main] INFO   testCases.TC_AccountRegistration - Registration successful
